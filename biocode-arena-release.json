@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "6c67a9ba05ccfa5be377c06480d8ec7d3a8a51a38f133076dbe6f7212a27c12a",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "opencode",
+    "cli_version": "opencode v2.5.1",
+    "context": "none",
+    "development_id": "20261220T231157276751_orthologs_opencode_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "99b79bf6046afe461b8d59a0c5f809017eb158437a61954b8ebd3c2b1afcb88d",
+    "mode": "agent",
+    "model": "local/glimmer_1_5",
+    "prompt_sha256": "54aaff42496a9cac36c9bc66a41f686ef41f6de370b59c07876d361b0d9dd304",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "orthologs"
+}
